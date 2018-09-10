@@ -1,1 +1,1 @@
-# Welcome to the jelly-fin wiki!
+# Welcome to the Jelly Fin wiki!
